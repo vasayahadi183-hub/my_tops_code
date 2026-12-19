@@ -1,0 +1,6 @@
+print("python poster day")
+print("location : bhavnagar")
+print("1.web app - Ex.swiggy")
+print("1.mobile app - Ex.uber")
+print("1.desktop app - Ex.vlc media player")
+print("1.game app - Ex.pubg")
